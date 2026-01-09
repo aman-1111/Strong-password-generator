@@ -1,0 +1,131 @@
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  width: 350px;
+  margin: 50px auto;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.password-box {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.password-box button {
+  margin-left: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.controls label {
+  display: block;
+  margin: 8px 0;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 10px;
+  background: #22c55e;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.generate-btn:hover {
+  background: #16a34a;
+}
+
+.strength {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.strength.weak {
+  color: red;
+}
+
+.strength.medium {
+  color: orange;
+}
+
+.strength.strong {
+  color: #22c55e;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+.password-box {
+  display: flex;
+  gap: 10px;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  color: #000;
+}
+
+.password-box button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.controls {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.generate-btn {
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.strength {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.strength.weak {
+  color: red;
+}
+
+.strength.medium {
+  color: orange;
+}
+
+.strength.strong {
+  color: lightgreen;
+}
